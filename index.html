@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!--
+  README — как залить на GitHub Pages
+  1. Создайте репозиторий и загрузите index.html, style.css, script.js в корень.
+  2. Settings → Pages → Source: "Deploy from a branch", ветка main, папка /root → Save.
+  3. Через минуту игра откроется по https://<user>.github.io/<repo>/
+  Локально: просто дважды кликните index.html. Сборка и зависимости не нужны.
+-->
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Багровый шарф — арена руин</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="frame">
+  <canvas id="game"></canvas>
+  <div id="hud">
+    <div class="bars">
+      <div class="bar hp"><i id="hp"></i></div>
+      <div class="bar st"><i id="st"></i></div>
+    </div>
+    <div class="info">Волна <b id="wave">1</b> &nbsp; Убито <b id="kills">0</b></div>
+  </div>
+  <div id="banner"></div>
+  <div id="menu" class="panel">
+    <h1>Багровый шарф</h1>
+    <p class="lead">Руины пали. Держи арену, пока стоишь на ногах.</p>
+    <dl>
+      <dt>WASD / стрелки</dt><dd>движение</dd>
+      <dt>Мышь</dt><dd>взгляд рыцаря и шарфа</dd>
+      <dt>ЛКМ</dt><dd>меч, до трёх ударов подряд</dd>
+      <dt>ПКМ / Shift / Space</dt><dd>рывок, неуязвимость на миг</dd>
+      <dt>P / Esc</dt><dd>пауза</dd>
+      <dt>R</dt><dd>заново после поражения</dd>
+    </dl>
+    <p class="go">Нажмите, чтобы начать</p>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

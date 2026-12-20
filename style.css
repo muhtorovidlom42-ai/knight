@@ -1,0 +1,28 @@
+:root{--ink:#d9cfb8;--ember:#ff9a3c;--scarf:#c8283a;--steel:#aab4c8;--night:#0b0a10}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:radial-gradient(circle at 50% 40%,#1a1722,var(--night) 70%);color:var(--ink);
+  font-family:"Courier New",ui-monospace,monospace;font-weight:700;overflow:hidden}
+body{display:grid;place-items:center}
+#frame{position:relative;line-height:0;box-shadow:0 0 0 3px #000,0 0 0 5px #3a3548,0 20px 60px #000}
+canvas{image-rendering:pixelated;image-rendering:crisp-edges;display:block;cursor:crosshair;background:#000}
+#hud{position:absolute;left:2%;top:3%;line-height:1.2;pointer-events:none;font-size:clamp(10px,2vw,18px);text-shadow:2px 2px 0 #000}
+.bar{width:clamp(90px,24vw,230px);height:clamp(7px,1.4vw,13px);background:#000;border:2px solid #3a3548;margin-bottom:4px}
+.bar i{display:block;height:100%;width:100%}
+.hp i{background:linear-gradient(#e8485a 40%,#8e1a2b 40%)}
+.st i{background:linear-gradient(#9fd35a 40%,#4f7a2a 40%)}
+.info{margin-top:6px;letter-spacing:.08em}
+.info b{color:var(--ember)}
+#banner{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;opacity:0;transition:opacity .4s;
+  font-size:clamp(18px,5vw,44px);letter-spacing:.12em;color:var(--ember);text-shadow:3px 3px 0 #000;text-align:center}
+#banner.show{opacity:1}
+#banner small{display:block;font-size:.4em;color:var(--ink);margin-top:.6em;letter-spacing:.05em}
+.panel{position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;align-items:center;gap:1.2em;
+  line-height:1.5;background:rgba(8,6,12,.82);padding:4%;text-align:center;font-size:clamp(10px,1.9vw,16px)}
+.panel.on{display:flex}
+h1{font-size:2.8em;color:var(--scarf);letter-spacing:.14em;text-shadow:3px 3px 0 #000,0 0 18px rgba(200,40,58,.5)}
+.lead{color:var(--steel)}
+dl{display:grid;grid-template-columns:auto auto;gap:.3em 1.5em;text-align:left}
+dt{color:var(--ember)}
+.go{color:var(--ember);animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.go{animation:none}}
